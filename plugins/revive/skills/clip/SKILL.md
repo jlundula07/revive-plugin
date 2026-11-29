@@ -21,12 +21,12 @@ Steps:
    - `get_rulebook` topics `start`, `moments` and `hooks` (every part), and `lessons`.
 5. Check `project_status` about every 30 seconds (run `sleep 30` in the terminal between checks) until `ready` is true. If it failed, say why in one line and stop.
 6. Read the whole transcript: `get_transcript`, every part. Use `get_words` and `get_frames` wherever you need to be sure of a line or of who is on screen.
-7. Find the moments: every one the recording really holds, best first (shorts unless the user asked for long-form or carousels). For each one:
-   - one idea, opening on a line a stranger can follow (the setup line when the moment leans on something said before);
-   - a clear start and a finished-thought end, in seconds;
-   - the on-screen hook, written for this moment, checked against the opening line, and the ending picked to close the hook;
-   - why it works for this creator's buyers, from their context.
-   Then go over the list again as a critic: cut the weak ones, sharpen every hook, check none overlaps another.
-8. Show the moments as a numbered list: title, times, hook (exactly as it will appear on screen), one line on why. Ask which to make. Don't send anything yet.
-9. When the user picks (by number, or "all"): Ask the user which format(s) they want: show every format from `list_formats` as a short numbered list (its name and what it looks like, one line each) and let them choose. The format is always the user's choice, never yours: don't pick it, don't suggest it was settled, and don't move on until they've answered. They can choose one format for every clip, a different one per clip, or several (one clip in each; credits per clip).
-10. Then carry on with the send-moments steps: send them with the formats they chose, then offer to edit them (`/revive:edit`).
+7. Find the moments: every one the recording really holds, best first, of all three kinds unless the user asked for fewer:
+   - shorts (reels): one idea, opening on a line a stranger can follow (the setup line when the moment leans on something said before), a finished-thought end;
+   - long-form moments: one whole topic as it was said, at least 60 s, usually 3 to 10 minutes;
+   - carousels: a moment that reads well as slides (a list, a framework, a story told in beats).
+   For each one: the kind, a clear start and end in seconds, the on-screen hook written for it (shorts; checked against the opening line, with the ending picked to close the hook), why it works for this creator's buyers from their context, and its goal, which you work out yourself and never ask: **connection** (builds trust and liking: a story, a belief, personality, behind the scenes) or **conversion** (moves the viewer to buy or act: the offer, proof, a result, an objection handled).
+   Then go over the list again as a critic: cut the weak ones, sharpen every hook, check none overlaps another of the same kind.
+8. Show the moments as a numbered list, each labelled up front by goal and kind ("Connection reel", "Conversion carousel", "Connection long-form"): title, times, hook (exactly as it will appear on screen), one line on why. Ask which to make. Don't send anything yet, and don't ask about formats or pace: Revive asks those.
+9. When the user picks (by number, or "all"), carry on with the send-moments steps: send them with their kind and goal.
+10. Then tell the user: open Revive, Studio, Claude Library, this recording, and answer the questions there (formats, pace, anything to know); Revive gives you a prompt, paste it here and I'll edit every clip. Wait for that prompt.
