@@ -25,8 +25,8 @@ Steps:
    - one idea, opening on a line a stranger can follow (the setup line when the moment leans on something said before);
    - a clear start and a finished-thought end, in seconds;
    - the on-screen hook, written for this moment, checked against the opening line, and the ending picked to close the hook;
-   - the format that suits the footage (`list_formats`; Hook Box is the default);
    - why it works for this creator's buyers, from their context.
    Then go over the list again as a critic: cut the weak ones, sharpen every hook, check none overlaps another.
-8. Show the moments as a numbered list: title, times, hook (exactly as it will appear on screen), format, one line on why. Ask which to make. Don't send anything yet.
-9. When the user picks (by number, or "all"), carry on with the send-moments steps: send them, then offer to edit them (`/revive:edit`).
+8. Show the moments as a numbered list: title, times, hook (exactly as it will appear on screen), one line on why. Ask which to make. Don't send anything yet.
+9. When the user picks (by number, or "all"): Ask the user which format(s) they want: show every format from `list_formats` as a short numbered list (its name and what it looks like, one line each) and let them choose. The format is always the user's choice, never yours: don't pick it, don't suggest it was settled, and don't move on until they've answered. They can choose one format for every clip, a different one per clip, or several (one clip in each; credits per clip).
+10. Then carry on with the send-moments steps: send them with the formats they chose, then offer to edit them (`/revive:edit`).

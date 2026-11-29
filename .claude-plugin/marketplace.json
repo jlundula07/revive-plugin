@@ -8,7 +8,7 @@
       "name": "revive",
       "source": "./plugins/revive",
       "description": "Revive commands for Claude Code: clip a recording, send moments, edit and render clips in Revive",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }

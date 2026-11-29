@@ -1,6 +1,6 @@
 {
   "name": "revive",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Revive commands: /revive:clip finds the moments of a recording and writes the hooks, /revive:send-moments sends them to Revive, /revive:edit edits each clip, /revive:render makes them, /revive:projects shows what's in Revive. Needs Revive open on this Mac and connected (Revive > Account > Connect Claude).",
   "author": {
     "name": "Revive"
